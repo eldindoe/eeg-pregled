@@ -1,0 +1,7 @@
+streamlit
+plotly
+mne
+numpy
+scipy
+matplotlib
+certifi
